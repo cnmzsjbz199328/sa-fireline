@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.0-alpha — architecture preview
+
+- Extract stylesheet, embedded assets, terrain, campaign configuration and the weather request service into separately maintained files.
+- Preserve game simulation, renderer, controls and existing artwork.
+- Clarify automatic weather-model selection in the interface.
+- ES modules require HTTP hosting.
+- Simulation and rendering interfaces remain a later refactoring step.
+
 ## 0.1.0-alpha — 2026-12-22
 
 ### Added
