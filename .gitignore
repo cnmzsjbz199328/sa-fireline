@@ -1,0 +1,21 @@
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Dependencies and build artifacts (for future development)
+node_modules/
+dist/
+build/
+coverage/
+*.log
